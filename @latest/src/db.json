@@ -1,0 +1,18 @@
+{
+  "Practice": [
+    {
+      "id": "d3f2",
+      "name": "aman",
+      "email": "amantyagi7024@gmail.com",
+      "contact": "2",
+      "age": "3"
+    },
+    {
+      "id": "904a",
+      "name": "ashu",
+      "email": "ashu@gmail.com",
+      "contact": "3",
+      "age": "77"
+    }
+  ]
+}
